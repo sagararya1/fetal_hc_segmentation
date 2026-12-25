@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Fetal Head Circumference Measurement from Ultrasound (HC18)
 
 PyTorch project for segmenting the fetal skull in 2D ultrasound scans, estimating head circumference in millimeters, and flagging unreliable predictions using Test-Time Augmentation (TTA).
