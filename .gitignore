@@ -1,0 +1,4 @@
+__pycache__/
+*.pt
+prediction.png
+.ipynb_checkpoints/
